@@ -33,6 +33,13 @@ AI-integrated tools must not be listed as commit authors or co-authors (for exam
 
 ## Prerequisites
 
+`nix develop` from the root of this checkout opens a shell with the tools for steps 1–7.
+This requires Nix with flakes and the `nix-command` feature enabled. Stay in the shell when
+you change into the period repository. On first use, Elan downloads the Lean and Lake versions
+selected by the work package's `lean-toolchain`. If you haven't authenticated the GitHub CLI
+on this machine, run `gh auth login` before step 1.
+
+For manual installation, the paper workflow uses the GitHub CLI (`gh`) in addition to
 `git` (`>= 2.25`), `curl`, `python3` (`>= 3.10`), and [`elan`](https://github.com/leanprover/elan) (`curl https://elan.lean-lang.org/elan-init.sh -sSf | sh`).
 
 ## 1. Formalize a paper (`formal-papers-<period>`)
