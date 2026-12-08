@@ -1,0 +1,3 @@
+[submodule "formal-papers-2026"]
+	path = formal-papers-2026
+	url = git@github.com:mkorje/formal-papers-2026.git
